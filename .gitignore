@@ -1,0 +1,15 @@
+# Dependencies
+node_modules/
+client/node_modules/
+server/node_modules/
+
+# Environment Variables (Sensitive Info)
+server/.env
+.env
+
+# Production Build
+client/build/
+
+# Uploads and Logs
+server/uploads/
+npm-debug.log*
